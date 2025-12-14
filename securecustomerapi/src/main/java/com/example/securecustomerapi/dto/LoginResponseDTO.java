@@ -1,0 +1,70 @@
+// Source code is decompiled from a .class file using FernFlower decompiler (from Intellij IDEA).
+package com.example.securecustomerapi.dto;
+
+public class LoginResponseDTO {
+   private String token;
+   private String refreshToken;
+   private String type = "Bearer";
+   private String username;
+   private String email;
+   private String role;
+
+   public LoginResponseDTO() {
+   }
+
+   public LoginResponseDTO(String token, String refreshToken, String username, String email, String role) {
+      this.token = token;
+      this.refreshToken = refreshToken;
+      this.username = username;
+      this.email = email;
+      this.role = role;
+   }
+
+   public String getToken() {
+      return this.token;
+   }
+
+   public void setToken(String token) {
+      this.token = token;
+   }
+
+   public String getRefreshToken() {
+      return this.refreshToken;
+   }
+
+   public void setRefreshToken(String refreshToken) {
+      this.refreshToken = refreshToken;
+   }
+
+   public String getType() {
+      return this.type;
+   }
+
+   public void setType(String type) {
+      this.type = type;
+   }
+
+   public String getUsername() {
+      return this.username;
+   }
+
+   public void setUsername(String username) {
+      this.username = username;
+   }
+
+   public String getEmail() {
+      return this.email;
+   }
+
+   public void setEmail(String email) {
+      this.email = email;
+   }
+
+   public String getRole() {
+      return this.role;
+   }
+
+   public void setRole(String role) {
+      this.role = role;
+   }
+}
